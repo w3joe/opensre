@@ -783,13 +783,6 @@ Thanks goes to these amazing people:
         </a>
     </td>
             <td align="center" width="8%">
-        <a href="https://github.com/Agnuxo1">
-            <img src="https://avatars.githubusercontent.com/u/166046035?v=4" width="45" alt="Agnuxo1"/>
-            <br />
-            <sub><b>Agnuxo1</b></sub>
-        </a>
-    </td>
-            <td align="center" width="8%">
         <a href="https://github.com/Ryjen1">
             <img src="https://avatars.githubusercontent.com/u/114498519?v=4" width="45" alt="Ryjen1"/>
             <br />
@@ -859,8 +852,6 @@ Thanks goes to these amazing people:
             <sub><b>Dipxssi</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/sirohikartik">
             <img src="https://avatars.githubusercontent.com/u/99896785?v=4" width="45" alt="sirohikartik"/>
@@ -868,6 +859,8 @@ Thanks goes to these amazing people:
             <sub><b>sirohikartik</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/imjohnzakkam">
             <img src="https://avatars.githubusercontent.com/u/42964266?v=4" width="45" alt="imjohnzakkam"/>
@@ -945,8 +938,6 @@ Thanks goes to these amazing people:
             <sub><b>turancannb02</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/ShivaniNR">
             <img src="https://avatars.githubusercontent.com/u/47320667?v=4" width="45" alt="ShivaniNR"/>
@@ -954,6 +945,8 @@ Thanks goes to these amazing people:
             <sub><b>ShivaniNR</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/0xDevNinja">
             <img src="https://avatars.githubusercontent.com/u/102245100?v=4" width="45" alt="0xDevNinja"/>
@@ -1031,8 +1024,6 @@ Thanks goes to these amazing people:
             <sub><b>Gingiris</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/rameshkumarkoyya">
             <img src="https://avatars.githubusercontent.com/u/109403918?v=4" width="45" alt="rameshkumarkoyya"/>
@@ -1040,6 +1031,8 @@ Thanks goes to these amazing people:
             <sub><b>rameshkumarkoyya</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/JustInCache">
             <img src="https://avatars.githubusercontent.com/u/105823120?v=4" width="45" alt="JustInCache"/>
@@ -1117,8 +1110,6 @@ Thanks goes to these amazing people:
             <sub><b>emefienem</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/TejasS1233">
             <img src="https://avatars.githubusercontent.com/u/145673356?v=4" width="45" alt="TejasS1233"/>
@@ -1126,6 +1117,8 @@ Thanks goes to these amazing people:
             <sub><b>TejasS1233</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/DsThakurRawat">
             <img src="https://avatars.githubusercontent.com/u/186957976?v=4" width="45" alt="DsThakurRawat"/>
@@ -1203,8 +1196,6 @@ Thanks goes to these amazing people:
             <sub><b>cloudenochcsis</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/umeraamir09">
             <img src="https://avatars.githubusercontent.com/u/130839691?v=4" width="45" alt="umeraamir09"/>
@@ -1212,6 +1203,8 @@ Thanks goes to these amazing people:
             <sub><b>umeraamir09</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/aksKrIITK">
             <img src="https://avatars.githubusercontent.com/u/196282905?v=4" width="45" alt="aksKrIITK"/>
@@ -1289,8 +1282,6 @@ Thanks goes to these amazing people:
             <sub><b>YauhenBichel</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/thisisharsh7">
             <img src="https://avatars.githubusercontent.com/u/95894045?v=4" width="45" alt="thisisharsh7"/>
@@ -1298,6 +1289,8 @@ Thanks goes to these amazing people:
             <sub><b>thisisharsh7</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/programmerloverun">
             <img src="https://avatars.githubusercontent.com/u/123237285?v=4" width="45" alt="programmerloverun"/>
@@ -1375,8 +1368,6 @@ Thanks goes to these amazing people:
             <sub><b>samdiano</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/Thibaultjaigu">
             <img src="https://avatars.githubusercontent.com/u/84420566?v=4" width="45" alt="Thibaultjaigu"/>
