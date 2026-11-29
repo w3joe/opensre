@@ -955,13 +955,6 @@ Thanks goes to these amazing people:
         </a>
     </td>
             <td align="center" width="8%">
-        <a href="https://github.com/blut-agent">
-            <img src="https://avatars.githubusercontent.com/u/278569635?v=4" width="45" alt="blut-agent"/>
-            <br />
-            <sub><b>blut-agent</b></sub>
-        </a>
-    </td>
-            <td align="center" width="8%">
         <a href="https://github.com/Ghraven">
             <img src="https://avatars.githubusercontent.com/u/115199279?v=4" width="45" alt="Ghraven"/>
             <br />
@@ -1031,8 +1024,6 @@ Thanks goes to these amazing people:
             <sub><b>rameshkumarkoyya</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/JustInCache">
             <img src="https://avatars.githubusercontent.com/u/105823120?v=4" width="45" alt="JustInCache"/>
@@ -1040,6 +1031,8 @@ Thanks goes to these amazing people:
             <sub><b>JustInCache</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/Genmin">
             <img src="https://avatars.githubusercontent.com/u/90125084?v=4" width="45" alt="Genmin"/>
@@ -1117,8 +1110,6 @@ Thanks goes to these amazing people:
             <sub><b>TejasS1233</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/DsThakurRawat">
             <img src="https://avatars.githubusercontent.com/u/186957976?v=4" width="45" alt="DsThakurRawat"/>
@@ -1126,6 +1117,8 @@ Thanks goes to these amazing people:
             <sub><b>DsThakurRawat</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/akshat1074">
             <img src="https://avatars.githubusercontent.com/u/138868940?v=4" width="45" alt="akshat1074"/>
@@ -1203,8 +1196,6 @@ Thanks goes to these amazing people:
             <sub><b>umeraamir09</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/aksKrIITK">
             <img src="https://avatars.githubusercontent.com/u/196282905?v=4" width="45" alt="aksKrIITK"/>
@@ -1212,6 +1203,8 @@ Thanks goes to these amazing people:
             <sub><b>aksKrIITK</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/zerone0x">
             <img src="https://avatars.githubusercontent.com/u/39543393?v=4" width="45" alt="zerone0x"/>
@@ -1289,8 +1282,6 @@ Thanks goes to these amazing people:
             <sub><b>thisisharsh7</b></sub>
         </a>
     </td>
-		</tr>
-		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/programmerloverun">
             <img src="https://avatars.githubusercontent.com/u/123237285?v=4" width="45" alt="programmerloverun"/>
@@ -1298,6 +1289,8 @@ Thanks goes to these amazing people:
             <sub><b>programmerloverun</b></sub>
         </a>
     </td>
+		</tr>
+		<tr>
             <td align="center" width="8%">
         <a href="https://github.com/abhinavgautam01">
             <img src="https://avatars.githubusercontent.com/u/183635986?v=4" width="45" alt="abhinavgautam01"/>
